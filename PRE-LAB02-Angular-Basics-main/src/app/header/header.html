@@ -1,0 +1,20 @@
+<header class="intro">
+  <div class="profile-label">PERSONAL PORTFOLIO</div>
+
+  <h1>{{ fullName() }}</h1>
+
+  <p class="contact">
+    {{ location() }} |
+    {{ phone() }} |
+    <a [href]="'mailto:' + email()">{{ email() }}</a>
+  </p>
+
+  <p class="tagline">
+    Aspiring Web Developer | Creative Thinker | Lifelong Learner
+  </p>
+</header>
+
+<section class="profile">
+  <h2 class="section-title">Personal Profile</h2>
+  <p>{{ profile() }}</p>
+</section>
